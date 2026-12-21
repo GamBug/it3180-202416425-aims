@@ -5,6 +5,11 @@ Mọi thay đổi đáng chú ý của AIMS-mini được ghi ở đây.
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-21
+
+### Fixed
+- `search_by_title()` không phân biệt hoa thường: tìm `"lion"` ra *The Lion King* (#23).
+
 ## [1.0.0] - 2026-12-21
 
 ### Added
