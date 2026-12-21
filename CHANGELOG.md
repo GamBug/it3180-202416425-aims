@@ -7,6 +7,7 @@ Mọi thay đổi đáng chú ý của AIMS-mini được ghi ở đây.
 
 ### Added
 - `Cart.sort_by_title()` và `Cart.sort_by_cost()`.
+- `search_by_category()` tìm đĩa theo thể loại.
 
 ## [1.0.0] - 2026-12-21
 
