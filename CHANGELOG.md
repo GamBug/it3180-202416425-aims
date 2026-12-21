@@ -5,9 +5,12 @@ Mọi thay đổi đáng chú ý của AIMS-mini được ghi ở đây.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-21
+
 ### Added
 - `Cart.sort_by_title()` và `Cart.sort_by_cost()`.
 - `search_by_category()` tìm đĩa theo thể loại.
+- CI GitHub Actions chạy unit test cho mọi PR vào `master` và `release/**`.
 
 ## [1.0.0] - 2026-12-21
 
