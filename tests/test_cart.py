@@ -30,6 +30,23 @@ class CartTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             cart.total_cost_with_discount(150)
 
+    def _cart_with_three_dvds(self):
+        cart = Cart()
+        cart.add_dvd(DigitalVideoDisc("Star Wars", cost=24.95))
+        cart.add_dvd(DigitalVideoDisc("Aladdin", cost=18.99))
+        cart.add_dvd(DigitalVideoDisc("The Lion King", cost=19.95))
+        return cart
+
+    def test_sort_by_title(self):
+        cart = self._cart_with_three_dvds()
+        titles = [dvd.title for dvd in cart.sort_by_title()]
+        self.assertEqual(titles, ["Aladdin", "Star Wars", "The Lion King"])
+
+    def test_sort_by_cost(self):
+        cart = self._cart_with_three_dvds()
+        titles = [dvd.title for dvd in cart.sort_by_cost()]
+        self.assertEqual(titles, ["Star Wars", "The Lion King", "Aladdin"])
+
 
 if __name__ == "__main__":
     unittest.main()
