@@ -33,6 +33,14 @@ class Cart:
         total = self.total_cost()
         return total * (100 - percent) / 100
 
+    def sort_by_title(self):
+        """Danh sách đĩa theo tiêu đề A→Z; cùng tiêu đề thì đĩa đắt hơn trước."""
+        return sorted(self.items, key=lambda dvd: (dvd.title, -dvd.cost))
+
+    def sort_by_cost(self):
+        """Danh sách đĩa theo giá giảm dần; cùng giá thì theo tiêu đề A→Z."""
+        return sorted(self.items, key=lambda dvd: (-dvd.cost, dvd.title))
+
     def print_cart(self):
         if not self.items:
             print("The cart is empty")
